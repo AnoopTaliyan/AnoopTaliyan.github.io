@@ -78,7 +78,27 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px
 </nav>
 
 <style>
-.hero{padding:72px 0 56px}
+.site-cta{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;margin-top:28px;background:var(--surface);border:2px solid var(--accent);border-radius:var(--radius);overflow:hidden;text-decoration:none;transition:.2s}
+.site-cta:hover{transform:translateY(-3px)}
+.site-cta img{display:block;width:100%;height:100%;min-height:220px;object-fit:cover;object-position:left center}
+.site-cta .tx{padding:28px}
+.site-cta h2{font-size:clamp(1.5rem,4vw,2rem);margin-bottom:10px}
+.site-cta p{color:var(--muted);margin-bottom:18px}
+@media(max-width:700px){.site-cta{grid-template-columns:1fr;margin-top:16px}.site-cta img{height:auto;min-height:0}.site-cta .tx{padding:20px}.site-cta .btn{width:100%;justify-content:center}}
+</style>
+<div class="wrap">
+  <a class="site-cta" href="/work/">
+    <img src="/work/avr-bricks.jpg" width="1264" height="564" alt="AVR Bricks, a Hindi and English website built by Anoop">
+    <div class="tx">
+      <h2>Apne business ki website banwani hai?</h2>
+      <p>Shops, cafes, PGs and coaching centres. I built this one for a brick kiln, with WhatsApp ordering.</p>
+      <span class="btn btn-primary">See websites and services →</span>
+    </div>
+  </a>
+</div>
+
+<style>
+.hero{padding:52px 0 56px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:center}
 .avatar{width:112px;height:112px;border-radius:50%;object-fit:cover;display:block;margin-bottom:20px;border:3px solid var(--accent);box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 15%,transparent)}
 .role{color:var(--accent);font-weight:600;font-size:.95rem;margin-bottom:14px}
@@ -110,26 +130,6 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px
     </div>
   </div>
 </header>
-
-<style>
-.site-cta{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;margin-bottom:68px;background:var(--surface);border:2px solid var(--accent);border-radius:var(--radius);overflow:hidden;text-decoration:none;transition:.2s}
-.site-cta:hover{transform:translateY(-3px)}
-.site-cta img{display:block;width:100%;height:100%;min-height:220px;object-fit:cover;object-position:left center}
-.site-cta .tx{padding:28px}
-.site-cta h2{font-size:clamp(1.5rem,4vw,2rem);margin-bottom:10px}
-.site-cta p{color:var(--muted);margin-bottom:18px}
-@media(max-width:700px){.site-cta{grid-template-columns:1fr;margin-bottom:48px}.site-cta img{height:auto;min-height:0}.site-cta .tx{padding:20px}.site-cta .btn{width:100%;justify-content:center}}
-</style>
-<div class="wrap">
-  <a class="site-cta" href="/work/">
-    <img src="/work/avr-bricks.jpg" width="1264" height="564" alt="AVR Bricks, a Hindi and English website built by Anoop">
-    <div class="tx">
-      <h2>Apne business ki website banwani hai?</h2>
-      <p>Shops, cafes, PGs and coaching centres. I built this one for a brick kiln, with WhatsApp ordering.</p>
-      <span class="btn btn-primary">See websites and services →</span>
-    </div>
-  </a>
-</div>
 
 <style>
 .interests{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
