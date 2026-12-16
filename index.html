@@ -18,6 +18,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://anooptaliyan.github.io/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230b0d12%22/><path d=%22M3 17h6l2-7 4 13 3-9 2 3h9%22 fill=%22none%22 stroke=%22%234ade80%22 stroke-width=%222.6%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>">
+<script>
+/* Instagram app, a link tapped on Instagram, or a link ending in ?ig */
+if (/Instagram/i.test(navigator.userAgent) || /^https?:\/\/([a-z0-9-]+\.)*instagram\.com(\/|$)/i.test(document.referrer) || /[?&](ig(=|&|$)|utm_source=ig)/i.test(location.search)) document.documentElement.classList.add("from-ig");
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
@@ -78,27 +82,7 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px
 </nav>
 
 <style>
-.site-cta{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;margin-top:28px;background:var(--surface);border:2px solid var(--accent);border-radius:var(--radius);overflow:hidden;text-decoration:none;transition:.2s}
-.site-cta:hover{transform:translateY(-3px)}
-.site-cta img{display:block;width:100%;height:100%;min-height:220px;object-fit:cover;object-position:left center}
-.site-cta .tx{padding:28px}
-.site-cta h2{font-size:clamp(1.5rem,4vw,2rem);margin-bottom:10px}
-.site-cta p{color:var(--muted);margin-bottom:18px}
-@media(max-width:700px){.site-cta{grid-template-columns:1fr;margin-top:16px}.site-cta img{height:auto;min-height:0}.site-cta .tx{padding:20px}.site-cta .btn{width:100%;justify-content:center}}
-</style>
-<div class="wrap">
-  <a class="site-cta" href="/work/">
-    <img src="/work/avr-bricks.jpg" width="1264" height="564" alt="AVR Bricks, a Hindi and English website built by Anoop">
-    <div class="tx">
-      <h2>Apne business ki website banwani hai?</h2>
-      <p>Shops, cafes, PGs and coaching centres. I built this one for a brick kiln, with WhatsApp ordering.</p>
-      <span class="btn btn-primary">See websites and services →</span>
-    </div>
-  </a>
-</div>
-
-<style>
-.hero{padding:52px 0 56px}
+.hero{padding:72px 0 56px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:center}
 .avatar{width:112px;height:112px;border-radius:50%;object-fit:cover;display:block;margin-bottom:20px;border:3px solid var(--accent);box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 15%,transparent)}
 .role{color:var(--accent);font-weight:600;font-size:.95rem;margin-bottom:14px}
@@ -110,6 +94,7 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px
 .fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.fig{min-height:240px}}
 </style>
+<div class="intro">
 <header class="hero">
   <div class="wrap">
     <div>
@@ -130,6 +115,34 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px
     </div>
   </div>
 </header>
+
+<style>
+.site-cta{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;margin-bottom:68px;background:var(--surface);border:2px solid var(--accent);border-radius:var(--radius);overflow:hidden;text-decoration:none;transition:.2s}
+.site-cta:hover{transform:translateY(-3px)}
+.site-cta img{display:block;width:100%;height:100%;min-height:220px;object-fit:cover;object-position:left center}
+.site-cta .tx{padding:28px}
+.site-cta h2{font-size:clamp(1.5rem,4vw,2rem);margin-bottom:10px}
+.site-cta p{color:var(--muted);margin-bottom:18px}
+@media(max-width:700px){.site-cta{grid-template-columns:1fr;margin-bottom:48px}.site-cta img{height:auto;min-height:0}.site-cta .tx{padding:20px}.site-cta .btn{width:100%;justify-content:center}}
+.intro{display:flex;flex-direction:column}
+.intro>.wrap{width:100%}
+/* visitors from Instagram see the website offer first */
+.from-ig .cta-wrap{order:-1}
+.from-ig .site-cta{margin:28px 0 0}
+.from-ig .hero{padding-top:52px}
+@media(max-width:700px){.from-ig .site-cta{margin-top:16px}}
+</style>
+<div class="wrap cta-wrap">
+  <a class="site-cta" href="/work/">
+    <img src="/work/avr-bricks.jpg" width="1264" height="564" alt="AVR Bricks, a Hindi and English website built by Anoop">
+    <div class="tx">
+      <h2>Apne business ki website banwani hai?</h2>
+      <p>Shops, cafes, PGs and coaching centres. I built this one for a brick kiln, with WhatsApp ordering.</p>
+      <span class="btn btn-primary">See websites and services →</span>
+    </div>
+  </a>
+</div>
+</div>
 
 <style>
 .interests{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
